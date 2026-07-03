@@ -1,0 +1,37 @@
+# Maven build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ML model binary (too large for git — copy manually after training)
+src/main/resources/models/*.onnx
+
+# Python venv
+.venv/
+
+# Python training artifacts
+training/__pycache__/
+training/*.pyc
+training/data/
+training/runs/
+training/models/*.onnx
+
+# Kaggle credentials
+kaggle.json
+
+# Generierte Test-Berichte (Ordner + .gitkeep bleiben versioniert)
+testing/reports/*
+!testing/reports/.gitkeep
+
+# Generierte, gestörte Robustheits-Testbilder (aus robustness_eval.py)
+testing/robustness/
